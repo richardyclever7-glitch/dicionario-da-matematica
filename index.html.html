@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dicionário da Matemática — Quiz GPT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <header>
+      <div>
+        <h1>🧮 Dicionário da Matemática</h1>
+        <div class="meta">Modo: misto (MCQ + resposta aberta) · Sobe de nível a cada 5 acertos</div>
+        <div style="margin-top:8px;">
+          Tema inicial:
+          <select id="themeSelect">
+            <option value="misturado">Misturado</option>
+            <option value="operacoes">Operações</option>
+            <option value="fracoes">Frações</option>
+            <option value="algebra">Álgebra</option>
+            <option value="geometria">Geometria</option>
+            <option value="probabilidade">Probabilidade</option>
+            <option value="calculo">Cálculo</option>
+          </select>
+        </div>
+      </div>
+      <div class="meta">Nível: <b id="level">1</b> · Acertos: <b id="levelHits">0</b>/5 · Total: <b id="totalCorrect">0</b></div>
+    </header>
+
+    <div id="area" class="area">Clique em <b>Nova Pergunta</b> para começar.</div>
+
+    <div id="choices" class="choices" style="display:none"></div>
+
+    <div class="controls">
+      <input id="textAnswer" class="inputAnswer" placeholder="Digite sua resposta (se aplicável)" />
+      <button id="submitText" class="choice" style="background:#1f7a2e">Enviar Resposta</button>
+      <button id="nextBtn" class="choice" style="background:#0b5a87">Nova Pergunta</button>
+      <button id="resetBtn" class="choice" style="background:#7a0b0b">Reiniciar</button>
+      <div style="flex:1"></div>
+      <div class="small" id="status">Pronto</div>
+    </div>
+
+    <footer>
+      <div>
+        <div class="progress"><i id="progressBar"></i></div>
+      </div>
+      <div class="small" id="feedback">Sem feedback ainda.</div>
+    </footer>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
